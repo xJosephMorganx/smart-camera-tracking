@@ -10,7 +10,17 @@ Python application converts them into relative servo commands for Arduino.
 
 ## Preview
 
-![PanTilt camera interface](docs/images/camera-studio.png)
+### Static
+
+![PanTilt camera preview](docs/images/static-preview.png)
+
+### Face
+
+![Face tracking with the detected face bounding box](docs/images/face-tracking.png)
+
+### Hand
+
+![Hand tracking with landmarks and an active pinch gesture](docs/images/hand-tracking.png)
 
 ## Demo video
 
@@ -71,6 +81,12 @@ OpenCV, NumPy and PyTorch are installed through the current dependency chain.
 Use a virtual environment rather than modifying system Python packages.
 
 ## Mechanical design and credits
+
+<p align="center">
+  <img src="docs/images/pan-tilt-assembly.png" alt="Assembled webcam on the 3D-printed pan-tilt mount with two servomotors" width="480">
+</p>
+
+The assembled camera mount with the custom webcam adapter.
 
 The physical pan-tilt mount uses the third-party
 [Pan Tilt Servo Antenna Tracker MG996R model on MakerWorld](https://makerworld.com/es/models/973248-pan-tilt-servo-antenna-tracker-mg996r#profileId-945437)
@@ -192,7 +208,7 @@ smart-camera-tracking/
 ├── config/local-settings.json # Local pinch setting; generated and ignored
 ├── docs/
 │   ├── web-interface.md
-│   └── images/camera-studio.png
+│   └── images/                  # App screenshots and assembly photo
 ├── tests/                     # Synthetic image, API and mocked hardware tests
 ├── requirements.txt
 ├── README.md
