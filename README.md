@@ -12,6 +12,12 @@ Python application converts them into relative servo commands for Arduino.
 
 ![PanTilt camera interface](docs/images/camera-studio.png)
 
+## Demo video
+
+[![Watch the PanTilt demonstration on YouTube](https://img.youtube.com/vi/uXeZEN174y8/hqdefault.jpg)](https://youtu.be/uXeZEN174y8)
+
+[Watch the demonstration on YouTube](https://youtu.be/uXeZEN174y8).
+
 ## Features
 
 | Control | Behavior |
@@ -63,6 +69,22 @@ rate: capture, inference and output share one worker.
 
 OpenCV, NumPy and PyTorch are installed through the current dependency chain.
 Use a virtual environment rather than modifying system Python packages.
+
+## Mechanical design and credits
+
+The physical pan-tilt mount uses the third-party
+[Pan Tilt Servo Antenna Tracker MG996R model on MakerWorld](https://makerworld.com/es/models/973248-pan-tilt-servo-antenna-tracker-mg996r#profileId-945437)
+as its mechanical base. **The original mount is not my design**; credit for
+that design belongs to its original creator, as listed on the linked page.
+The original model files are not redistributed in this repository.
+
+My contribution to the mechanical assembly is a custom camera adapter,
+designed in Autodesk Fusion to attach the camera to the mount. Its STL export
+will be added to this repository later; it is not included yet.
+
+For the original mount files and their usage terms, consult the MakerWorld
+listing. The software license below does not grant rights to the third-party
+mechanical design.
 
 ## Setup
 
